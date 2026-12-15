@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>신생아 분유량 계산기 | 몸무게·월령별 하루 총량·1회 수유량·수유텀</title>
+<meta name="description" content="아기 몸무게(kg)와 월령만 넣으면 하루 권장 분유량, 1회 적정 수유량, 권장 수유텀을 바로 계산합니다. 신생아 주수별 참고량과 이유식 병행 시 조정, 소변·탈수 체크리스트까지 정리했습니다.">
+<meta name="keywords" content="분유량 계산기, 신생아 분유량, 아기 분유량, 수유텀, 1회 수유량, 이유식 분유량, 몸무게 분유량">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#FFF7EC">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="생활플러스 정보노트">
+<meta property="og:title" content="신생아 분유량 계산기 | 몸무게·월령별 하루 총량·1회 수유량·수유텀">
+<meta property="og:description" content="몸무게와 월령으로 하루 분유량·1회 수유량·수유텀을 3초 만에 계산. 신생아 주수별 참고량, 이유식 병행 조정, 탈수 체크리스트 포함.">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%BC%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "신생아·아기 분유량 계산기",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "All",
+      "inLanguage": "ko",
+      "description": "아기 몸무게와 월령으로 하루 권장 분유량, 1회 수유량, 수유텀을 계산하는 참고용 도구",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"},
+      "publisher": {"@type": "Organization", "name": "생활플러스 정보노트"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "분유량은 몸무게로 어떻게 계산하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "이유식 시작 전 아기의 하루 분유량은 흔히 몸무게 1kg당 140~160mL(기준 150mL)로 어림합니다. 예를 들어 4.5kg 아기라면 630~720mL, 기준치로는 675mL입니다. 하루 총량은 960mL를 넘기지 않도록 보는 경우가 많고, 6개월 이후 이유식이 열량을 나눠 맡으면 1kg당 80~105mL 수준으로 낮아집니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "4.5kg 2개월 아기는 하루 얼마나 먹어야 하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "4.5kg × 150mL = 하루 약 675mL가 기준치이고, 630~720mL를 참고 범위로 봅니다. 하루 6회 먹인다면 1회 약 110~120mL씩 4시간 간격이 됩니다. 같은 체중이라도 잘 자고 체중이 늘고 소변이 하루 6회 이상이면 평균보다 적게 먹어도 괜찮습니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "하루 분유량이 1,000mL를 넘어도 되나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "어느 연령이라도 하루 960mL 이상은 과다섭취로 보아 비만 위험이 있다고 안내합니다. 대한소아청소년과학회도 생후 4개월 이전에 1회 240mL 이상, 하루 1,000mL로도 만족하지 않는다면 배고픔보다 빨고 싶은 욕구일 가능성이 높다고 설명합니다. 이럴 때는 더 먹이기보다 안아주기·쪽쪽이 등으로 달래 보세요."}
+        },
+        {
+          "@type": "Question",
+          "name": "이유식을 시작하면 분유량은 어떻게 줄이나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "6~12개월에는 이유식이 하루 열량의 일부를 맡으므로 분유량이 체중 비례로 계속 늘지 않습니다. 임신육아종합포털 아이사랑은 6~12개월 분유를 1kg당 90~100mL로 안내합니다. 이유식 1~2회면 하루 700~800mL, 3회로 늘면 500~700mL 정도가 참고 범위입니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "밤중 수유는 언제 끊어도 되나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "대한소아청소년과학회는 생후 2개월, 체중 5.5kg 이상부터 야간 수유를 건너뛸 수 있다고 안내합니다. 다만 생후 1개월 이전 아기가 5시간 이상 자며 공복이면 깨워서 먹이는 것이 좋습니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "분유를 갑자기 덜 먹는데 괜찮을까요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "하루하루 먹는 양은 원더윅스, 이앓이, 코막힘, 주변 자극에 산만해지는 시기 때문에 오르내립니다. 체중이 늘고 소변 기저귀가 하루 6회 이상이며 깨어 있을 때 눈을 맞춘다면 며칠 덜 먹는 것은 대개 지나가는 일입니다. 소변이 6회 미만으로 줄고 입이 마르거나 축 처지고 38도 이상 열이 나면 당일 진료가 필요합니다."}
+        },
+        {
+          "@type": "Question",
+          "name": "모유와 분유를 같이 먹으면 어떻게 계산하나요?",
+          "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 분유만 먹이는 경우를 기준으로 합니다. 모유는 먹은 양을 재기 어려워 함께 먹이는 경우 분유량만 따로 계산해야 합니다. 혼합 수유는 아기마다 차이가 커서 소아청소년과 의료진의 안내를 따르는 것이 좋습니다."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#FFF9F1;
+    --bg-2:#FFF3E4;
+    --card:#FFFFFF;
+    --ink:#3B2E27;
+    --ink-soft:#6F6157;
+    --ink-faint:#9C8C80;
+    --line:#F0E3D3;
+    --accent:#E4823F;
+    --accent-deep:#C4622A;
+    --accent-soft:#FDEBDD;
+    --mint:#3F9C82;
+    --mint-soft:#E6F4EF;
+    --warn:#B8502A;
+    --warn-soft:#FDEDE6;
+    --radius:20px;
+    --shadow:0 2px 10px rgba(120,86,54,.06), 0 12px 30px rgba(120,86,54,.05);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(120% 60% at 50% 0%, #FFF6EA 0%, var(--bg) 55%, #FFFDFA 100%);
+    color:var(--ink);
+    font-family:"Pretendard","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,"Apple Color Emoji","Noto Color Emoji",sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    letter-spacing:-.01em;
+    word-break:keep-all;
+    overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 16px 48px}
+  a{color:var(--accent-deep)}
+  .brand{
+    display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+    padding:18px 2px 6px;
+    font-size:13px;color:var(--ink-faint);
+  }
+  .brand b{color:var(--accent-deep);font-weight:700}
+  .brand .dot{width:3px;height:3px;border-radius:50%;background:var(--ink-faint);opacity:.6}
+  header.hero{padding:10px 2px 18px}
+  h1{
+    font-size:clamp(24px,6.4vw,32px);
+    line-height:1.28;
+    margin:0 0 8px;
+    letter-spacing:-.03em;
+    font-weight:800;
+  }
+  h1 .emoji{font-size:.95em}
+  .lede{margin:0;color:var(--ink-soft);font-size:15px}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:18px;
+    margin-bottom:14px;
+  }
+  .card h2{
+    font-size:17px;margin:0 0 4px;letter-spacing:-.02em;
+    display:flex;align-items:center;gap:6px;
+  }
+  .card .sub{margin:0 0 14px;font-size:12.5px;color:var(--ink-faint)}
+  .field{margin-bottom:18px}
+  .field:last-child{margin-bottom:4px}
+  .label{
+    display:block;font-size:13.5px;font-weight:700;color:var(--ink);
+    margin-bottom:8px;letter-spacing:-.01em;
+  }
+  .label small{font-weight:500;color:var(--ink-faint);font-size:11.5px;margin-left:4px}
+
+  /* 월령 칩 */
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    position:relative;flex:1 1 auto;min-width:calc(33.333% - 8px);
+  }
+  .chip input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .chip span{
+    display:block;text-align:center;
+    padding:11px 6px;
+    border:1.5px solid var(--line);
+    border-radius:14px;
+    background:#FFFDFA;
+    font-size:13px;font-weight:600;color:var(--ink-soft);
+    cursor:pointer;
+    transition:all .15s ease;
+    line-height:1.25;
+  }
+  .chip input:checked + span{
+    background:var(--accent-soft);
+    border-color:var(--accent);
+    color:var(--accent-deep);
+    box-shadow:0 2px 8px rgba(228,130,63,.15);
+  }
+  .chip input:focus-visible + span{outline:2px solid var(--accent);outline-offset:2px}
+  .chip span em{display:block;font-style:normal;font-size:10.5px;font-weight:500;color:var(--ink-faint);margin-top:1px}
+  .chip input:checked + span em{color:var(--accent-deep);opacity:.8}
+
+  /* 몸무게 */
+  .weight-row{display:flex;align-items:flex-start;gap:12px;margin-top:2px}
+  .weight-slide{flex:1;min-width:0}
+  .weight-num{
+    display:flex;align-items:baseline;gap:2px;
+    border:1.5px solid var(--line);border-radius:14px;background:#FFFDFA;
+    padding:6px 10px;flex:0 0 132px;
+  }
+  .weight-num input{
+    width:70px;border:0;background:transparent;font:inherit;
+    font-size:22px;font-weight:800;color:var(--ink);text-align:right;
+    padding:0;outline:none;-moz-appearance:textfield;
+  }
+  .weight-num input::-webkit-outer-spin-button,
+  .weight-num input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+  .weight-num span{font-size:13px;font-weight:700;color:var(--ink-faint)}
+  input[type=range]{
+    -webkit-appearance:none;appearance:none;
+    width:100%;height:34px;background:transparent;cursor:pointer;margin:0;
+  }
+  input[type=range]::-webkit-slider-runnable-track{
+    height:8px;border-radius:99px;
+    background:linear-gradient(90deg,var(--accent) var(--fill,50%), #F2E4D4 var(--fill,50%));
+  }
+  input[type=range]::-moz-range-track{
+    height:8px;border-radius:99px;
+    background:linear-gradient(90deg,var(--accent) var(--fill,50%), #F2E4D4 var(--fill,50%));
+  }
+  input[type=range]::-webkit-slider-thumb{
+    -webkit-appearance:none;width:26px;height:26px;border-radius:50%;
+    background:#fff;border:3px solid var(--accent);
+    box-shadow:0 2px 6px rgba(196,98,42,.28);margin-top:-9px;
+  }
+  input[type=range]::-moz-range-thumb{
+    width:22px;height:22px;border-radius:50%;
+    background:#fff;border:3px solid var(--accent);
+    box-shadow:0 2px 6px rgba(196,98,42,.28);
+  }
+  input[type=range]:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:99px}
+  .range-scale{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-faint);margin-top:-2px;padding:0 2px}
+
+  /* 주수 칩 */
+  .weeks-block{margin-top:14px;padding:14px;background:var(--bg-2);border-radius:14px;border:1px solid #F6E7D4}
+  .weeks-block .label{margin-bottom:8px;font-size:12.5px}
+  .chips.small .chip span{padding:9px 4px;font-size:12px;border-radius:11px}
+
+  /* 셀렉트 */
+  select{
+    width:100%;padding:13px 12px;border:1.5px solid var(--line);border-radius:14px;
+    background:#FFFDFA;font:inherit;font-size:15px;font-weight:600;color:var(--ink);
+    appearance:none;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%239C8C80' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 14px center;
+  }
+  select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+  .hint{font-size:12px;color:var(--ink-faint);margin:7px 2px 0}
+
+  /* 결과 */
+  .result-main{
+    background:linear-gradient(160deg,#FFF6EA 0%,#FDECDB 100%);
+    border:1px solid #F6DFC7;
+    border-radius:18px;
+    padding:20px 18px 16px;
+    text-align:center;
+    margin-bottom:12px;
+  }
+  .result-main .cap{font-size:13px;font-weight:700;color:var(--accent-deep);letter-spacing:-.01em}
+  .big{
+    font-size:clamp(42px,12vw,54px);
+    font-weight:700;line-height:1.05;letter-spacing:-.045em;
+    color:#8F4416;margin:4px 0 2px;
+    font-variant-numeric:tabular-nums;
+  }
+  .big .unit{font-size:.42em;font-weight:700;margin-left:3px;letter-spacing:0}
+  .result-main .range{font-size:14px;color:#9A6339;font-weight:600}
+  .result-main .formula{
+    margin-top:10px;padding-top:10px;border-top:1px dashed #EBCDAE;
+    font-size:12.5px;color:#9A6339;
+  }
+  .badges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
+  .badge{
+    font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:99px;
+    background:#fff;border:1px solid #F0DAC2;color:#8F4416;
+  }
+  .result-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .result-mini{
+    background:#FFFDFA;border:1px solid var(--line);border-radius:16px;
+    padding:14px 12px;text-align:center;
+  }
+  .result-mini .cap{font-size:11.5px;font-weight:700;color:var(--ink-faint)}
+  .result-mini .val{
+    font-size:clamp(23px,6.8vw,29px);font-weight:700;line-height:1.25;letter-spacing:-.04em;
+    color:var(--ink);margin:3px 0 0;font-variant-numeric:tabular-nums;word-break:keep-all;
+  }
+  .result-mini .val .unit{font-size:.45em;font-weight:700;margin-left:2px;color:var(--ink-soft)}
+  .result-mini .foot{font-size:11.5px;color:var(--ink-faint);margin-top:2px}
+  .notes{margin:12px 0 0;padding:0;list-style:none}
+  .notes li{
+    position:relative;padding:8px 10px 8px 26px;font-size:13px;line-height:1.55;
+    color:var(--ink-soft);background:#FFFCF7;border-radius:10px;margin-bottom:6px;
+  }
+  .notes li::before{
+    content:"";position:absolute;left:11px;top:15px;width:6px;height:6px;border-radius:50%;
+    background:var(--accent);opacity:.75;
+  }
+  .notes li.warn{background:var(--warn-soft);color:#8E3E1E}
+  .notes li.warn::before{background:var(--warn)}
+  .notes li:empty{display:none}
+  .result-actions{display:flex;gap:8px;margin-top:12px}
+  .btn{
+    flex:1;padding:13px 12px;border-radius:14px;border:1.5px solid var(--line);
+    background:#fff;color:var(--ink-soft);font:inherit;font-size:14px;font-weight:700;
+    cursor:pointer;transition:.15s;min-height:48px;
+  }
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 4px 12px rgba(228,130,63,.25)}
+  .btn:active{transform:translateY(1px)}
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+  /* 신생아 주수 안내 */
+  .week-note{
+    margin-top:12px;padding:14px;border-radius:14px;
+    background:var(--mint-soft);border:1px solid #D3EAE2;
+  }
+  .week-note h3{margin:0 0 6px;font-size:13.5px;color:#2C7A63}
+  .week-note p{margin:0;font-size:13px;color:#3D6B5D}
+  .week-note .wline{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:5px 0;border-bottom:1px dashed #CFE6DE}
+  .week-note .wline:last-child{border-bottom:0}
+  .week-note .wline b{color:#235F4C}
+
+  /* 체크리스트 */
+  .check-list{margin:0;padding:0;list-style:none}
+  .check-list li{margin-bottom:2px}
+  .check-item{
+    display:flex;gap:11px;align-items:flex-start;
+    padding:11px 10px;border-radius:12px;cursor:pointer;
+    font-size:14px;line-height:1.5;transition:background .15s;
+  }
+  .check-item:hover{background:#FFFCF7}
+  .check-item input{
+    -webkit-appearance:none;appearance:none;
+    flex:0 0 22px;width:22px;height:22px;margin:2px 0 0;
+    border:1.8px solid #DEC9B4;border-radius:7px;background:#fff;
+    cursor:pointer;position:relative;transition:.15s;
+  }
+  .check-item input:checked{background:var(--warn);border-color:var(--warn)}
+  .check-item input:checked::after{
+    content:"";position:absolute;left:6px;top:2px;width:6px;height:11px;
+    border:solid #fff;border-width:0 2.2px 2.2px 0;transform:rotate(43deg);
+  }
+  .check-item input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .check-item input:checked ~ span{color:var(--warn);font-weight:600}
+  .verdict{
+    margin-top:12px;padding:14px;border-radius:14px;font-size:14px;font-weight:700;
+    background:var(--mint-soft);color:#256B55;border:1px solid #D3EAE2;
+  }
+  .verdict.warn{background:var(--warn-soft);color:#8E3E1E;border-color:#F3D6C8}
+  .verdict .vs{display:block;font-size:12px;font-weight:500;margin-top:3px;opacity:.9}
+  .good-signs{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--ink-soft)}
+  .good-signs li{margin-bottom:3px}
+
+  /* 티스토리 카드 */
+  .post-card{
+    display:flex;align-items:center;gap:14px;
+    padding:16px;border-radius:16px;text-decoration:none;
+    background:linear-gradient(135deg,#FFF4E8,#FDEFE0);
+    border:1px solid #F3DFC8;
+    transition:transform .15s, box-shadow .15s;
+  }
+  .post-card:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(150,100,60,.12)}
+  .post-card .thumb{
+    flex:0 0 46px;width:46px;height:46px;border-radius:13px;
+    background:#fff;display:flex;align-items:center;justify-content:center;
+    font-size:22px;border:1px solid #F3DFC8;
+  }
+  .post-card .txt{flex:1;min-width:0}
+  .post-card .kicker{display:block;font-size:11px;font-weight:800;color:var(--accent-deep);letter-spacing:.02em}
+  .post-card .title{display:block;font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.4;margin-top:2px}
+  .post-card .arrow{flex:0 0 auto;color:var(--accent);font-size:18px;font-weight:700}
+
+  /* 표 */
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -4px}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  caption{text-align:left;font-size:12px;color:var(--ink-faint);padding:6px 4px 8px;caption-side:top}
+  th,td{padding:10px 8px;text-align:center;border-bottom:1px solid #F4E9DC}
+  th{font-size:12px;font-weight:700;color:#8A7364;background:#FFFBF5;white-space:nowrap}
+  th:first-child,td:first-child{text-align:left;white-space:nowrap;font-weight:600}
+  td{color:var(--ink-soft);font-variant-numeric:tabular-nums}
+  tr:last-child td{border-bottom:0}
+  tbody tr.hl{background:#FFF6EA}
+  tbody tr.hl td{color:#8F4416;font-weight:700}
+
+  /* FAQ */
+  details.faq{
+    border:1px solid var(--line);border-radius:14px;background:#fff;
+    margin-bottom:8px;overflow:hidden;
+  }
+  details.faq summary{
+    list-style:none;cursor:pointer;padding:14px 42px 14px 15px;
+    font-size:14px;font-weight:700;position:relative;line-height:1.45;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{
+    content:"+";position:absolute;right:16px;top:50%;transform:translateY(-50%);
+    font-size:20px;font-weight:400;color:var(--accent);line-height:1;
+  }
+  details.faq[open] summary::after{content:"–"}
+  details.faq[open] summary{background:#FFFCF7}
+  details.faq .answer{padding:0 15px 15px;font-size:13.5px;color:var(--ink-soft);line-height:1.7}
+  details.faq .answer p{margin:0 0 8px}
+  details.faq .answer p:last-child{margin:0}
+
+  /* 출처 */
+  .sources{font-size:12px;color:var(--ink-faint);line-height:1.75}
+  .sources ul{margin:6px 0 0;padding-left:16px}
+  .sources li{margin-bottom:4px}
+  .disclaimer{
+    font-size:12.5px;color:#8A6A4E;background:#FFF4E8;border:1px dashed #EFD6BC;
+    border-radius:14px;padding:13px 14px;line-height:1.65;
+  }
+
+  /* 푸터 */
+  footer.site{
+    max-width:760px;margin:0 auto;padding:8px 16px 44px;
+    color:var(--ink-faint);font-size:12px;
+  }
+  footer.site nav{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:10px}
+  footer.site nav button{
+    background:none;border:0;padding:2px 0;font:inherit;font-size:12px;
+    color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer;
+  }
+  footer.site nav a{color:var(--ink-soft);text-decoration:underline;text-underline-offset:3px}
+  footer.site .cr{color:#B3A498;font-size:11.5px;line-height:1.7}
+
+  /* 모달 */
+  dialog{
+    border:0;border-radius:18px;padding:0;max-width:420px;width:calc(100% - 32px);
+    box-shadow:0 20px 60px rgba(80,50,30,.25);color:var(--ink);background:#fff;
+  }
+  dialog::backdrop{background:rgba(59,46,39,.45)}
+  dialog .d-head{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 8px}
+  dialog h3{margin:0;font-size:16px}
+  dialog .d-close{
+    background:none;border:0;font-size:22px;line-height:1;color:var(--ink-faint);
+    cursor:pointer;padding:4px 8px;
+  }
+  dialog .d-body{padding:0 18px 18px;font-size:13.5px;color:var(--ink-soft);line-height:1.7}
+  dialog .d-body p{margin:0 0 10px}
+  dialog .d-body p:last-child{margin:0}
+
+  @media (max-width:480px){
+    table{font-size:12.5px}
+    th,td{padding:9px 4px}
+    .post-card{padding:14px}
+  }
+  @media (min-width:720px){
+    .wrap{padding:0 24px 56px}
+    .chip{min-width:calc(16.666% - 8px)}
+    .chips.small .chip{min-width:calc(33.333% - 8px)}
+    .card{padding:22px}
+    .result-grid{gap:12px}
+  }
+  @media (min-width:980px){
+    .wrap{max-width:1040px;padding:0 28px 56px}
+    footer.site{max-width:1040px;padding:8px 28px 44px}
+    main{display:grid;grid-template-columns:366px minmax(0,1fr);gap:18px;align-items:start}
+    main > .card{margin-bottom:0;margin-top:18px}
+    main > .card:first-of-type{margin-top:0}
+    #inputCard{grid-column:1;grid-row:1 / span 20;position:sticky;top:18px;margin-top:0}
+    #inputCard .chip{min-width:calc(33.333% - 8px)}
+    main > .card:not(#inputCard){grid-column:2}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  @media print{body{background:#fff}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<noscript><div style="max-width:640px;margin:16px auto;padding:14px 16px;border-radius:14px;background:#FFF4E8;border:1px solid #EFD6BC;color:#8A6A4E;font-size:14px">이 계산기는 자바스크립트로 동작합니다. 브라우저에서 자바스크립트를 켜면 바로 계산할 수 있습니다.</div></noscript>
+<div class="wrap">
+  <div class="brand">
+    <b>베이비케어 계산기</b><span class="dot"></span><span>생활플러스 정보노트</span>
+  </div>
+
+  <header class="hero">
+    <h1><span class="emoji">🍼</span> 신생아·아기 분유량 계산기</h1>
+    <p class="lede">몸무게와 월령만 넣으면 <b>하루 총 분유량</b>, <b>1회 수유량</b>, <b>수유텀</b>을 바로 계산해 드립니다. 참고용이며, 수유량은 아기마다 다릅니다.</p>
+  </header>
+
+  <main>
+    <!-- 입력 -->
+    <section class="card" id="inputCard" aria-labelledby="h-input">
+      <h2 id="h-input">👶 아기 정보 입력</h2>
+      <p class="sub">소수점까지 입력할 수 있어요. 입력한 값은 서버로 전송되지 않고, 어디에도 저장되지 않습니다.</p>
+
+      <div class="field">
+        <span class="label" id="lbl-month">아기 월령 <small>만 나이 기준</small></span>
+        <div class="chips" role="radiogroup" aria-labelledby="lbl-month" id="months">
+          <label class="chip"><input type="radio" name="month" value="0-1"><span>0~1개월<em>신생아</em></span></label>
+          <label class="chip"><input type="radio" name="month" value="1-2" checked><span>1~2개월</span></label>
+          <label class="chip"><input type="radio" name="month" value="2-4"><span>2~4개월</span></label>
+          <label class="chip"><input type="radio" name="month" value="4-6"><span>4~6개월</span></label>
+          <label class="chip"><input type="radio" name="month" value="6-9"><span>6~9개월<em>이유식</em></span></label>
+          <label class="chip"><input type="radio" name="month" value="9-12"><span>9~12개월<em>이유식</em></span></label>
+        </div>
+        <div class="weeks-block" id="weeksBlock" hidden>
+          <span class="label" id="lbl-week">태어난 지 몇 주 되었나요?</span>
+          <div class="chips small" role="radiogroup" aria-labelledby="lbl-week" id="weeks">
+            <label class="chip"><input type="radio" name="week" value="w1"><span>1주 이내</span></label>
+            <label class="chip"><input type="radio" name="week" value="w2" checked><span>1~2주</span></label>
+            <label class="chip"><input type="radio" name="week" value="w3"><span>2~4주</span></label>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="weightNum">현재 몸무게</label>
+        <div class="weight-row">
+          <div class="weight-num">
+            <input id="weightNum" type="number" inputmode="decimal" min="2" max="15" step="0.1" value="4.5" aria-describedby="weightScale">
+            <span>kg</span>
+          </div>
+          <div class="weight-slide">
+            <input id="weightRange" type="range" min="2" max="15" step="0.1" value="4.5" aria-label="몸무게 슬라이더">
+            <div class="range-scale" id="weightScale"><span>2kg</span><span>8kg</span><span>15kg</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label class="label" for="feeds">하루 수유 횟수 <small>모르면 자동 추천</small></label>
+        <select id="feeds">
+          <option value="auto" selected>자동 추천 (월령에 맞춰)</option>
+          <option value="3">3회</option>
+          <option value="4">4회</option>
+          <option value="5">5회</option>
+          <option value="6">6회</option>
+          <option value="7">7회</option>
+          <option value="8">8회</option>
+          <option value="9">9회</option>
+          <option value="10">10회</option>
+        </select>
+        <p class="hint" id="feedHint">실제로 먹이는 횟수가 다르면 직접 골라 주세요. 하루 총량은 그대로 두고 1회량만 다시 나눕니다.</p>
+      </div>
+
+      <div class="field" id="solidField" hidden>
+        <span class="label" id="lbl-solid">이유식 병행 <small>6개월 이후</small></span>
+        <div class="chips small" role="radiogroup" aria-labelledby="lbl-solid" id="solid">
+          <label class="chip"><input type="radio" name="solid" value="none"><span>아직 시작 전</span></label>
+          <label class="chip"><input type="radio" name="solid" value="s12" checked><span>1~2회</span></label>
+          <label class="chip"><input type="radio" name="solid" value="s3"><span>3회</span></label>
+        </div>
+        <p class="hint">이유식이 하루 열량의 일부를 맡으면 분유량은 체중 비례보다 낮아집니다.</p>
+      </div>
+    </section>
+
+    <!-- 결과 -->
+    <section class="card" aria-labelledby="h-result" id="resultCard">
+      <h2 id="h-result">📋 계산 결과 <span aria-hidden="true" style="font-size:12px;font-weight:500;color:var(--ink-faint)">· 참고값</span></h2>
+      <p class="sub" id="resultSub">입력값이 바뀌면 자동으로 다시 계산됩니다.</p>
+
+      <div class="result-main" role="status" aria-live="polite">
+        <div class="cap" id="mainCap">하루 권장 총 분유량</div>
+        <div class="big"><span id="totalBase">675</span><span class="unit">mL</span></div>
+        <div class="range" id="totalRange">참고 범위 630 ~ 720mL</div>
+        <div class="badges" id="mainBadges"></div>
+        <div class="formula" id="formula">4.5kg × 150mL/kg = 675mL</div>
+      </div>
+
+      <div class="result-grid">
+        <div class="result-mini">
+          <div class="cap" id="perFeedCap">1회 적정 수유량</div>
+          <div class="val"><span id="perFeed">110</span><span class="unit">mL</span></div>
+          <div class="foot" id="perFeedRange">110 ~ 120mL</div>
+        </div>
+        <div class="result-mini">
+          <div class="cap">권장 수유텀</div>
+          <div class="val"><span id="interval">4시간</span></div>
+          <div class="foot" id="intervalFoot">하루 6회 기준</div>
+        </div>
+      </div>
+
+      <div class="week-note" id="weekNote" hidden></div>
+
+      <ul class="notes" id="notes"></ul>
+
+      <div class="result-actions">
+        <button class="btn primary" id="copyBtn" type="button">결과 복사하기</button>
+        <button class="btn" id="resetBtn" type="button">초기화</button>
+      </div>
+    </section>
+
+    <!-- 신생아 주수별 표 -->
+    <section class="card" aria-labelledby="h-week-table" id="weekTableCard" hidden>
+      <h2 id="h-week-table">🗓️ 생후 주수별 참고량</h2>
+      <p class="sub">첫 한 달은 위가 작아 계산식보다 '하루 몇 번'이 더 중요합니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>대한소아청소년과학회·신생아 중환자실 안내를 정리한 참고값</caption>
+          <thead><tr><th>시기</th><th>1회량</th><th>하루 횟수</th><th>하루 총량(참고)</th></tr></thead>
+          <tbody>
+            <tr><td>1주 이내</td><td>30~60mL</td><td>8~10회</td><td>250~450mL</td></tr>
+            <tr><td>1~2주</td><td>50~80mL</td><td>7~8회</td><td>400~600mL</td></tr>
+            <tr><td>2~4주</td><td>60~100mL</td><td>6~7회</td><td>450~700mL</td></tr>
+            <tr><td>1개월 이후</td><td>120mL에서 시작</td><td>6~7회</td><td>점차 증량</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">첫 2~3일은 한 번에 30~60mL로 시작해 3~4시간마다 60~90mL로 늘려 갑니다. 아기가 자느라 5시간 넘게 공복이면 깨워서 먹이세요.</p>
+    </section>
+
+    <!-- 월령별 표 -->
+    <section class="card" aria-labelledby="h-month-table">
+      <h2 id="h-month-table">📊 월령별 1회량·횟수 참고표</h2>
+      <p class="sub">분유만 먹이는 경우, 이유식 시작 전 기준입니다.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>국내 병원·육아 안내에서 흔히 쓰는 범위를 정리한 값 (아기마다 차이가 큽니다)</caption>
+          <thead><tr><th>월령</th><th>1회량</th><th>하루 횟수</th><th>하루 총량</th></tr></thead>
+          <tbody id="monthTableBody">
+            <tr data-b="0-1"><td>0~1개월</td><td>60~120mL</td><td>6~10회</td><td>400~700mL</td></tr>
+            <tr data-b="1-2"><td>1~2개월</td><td>120~160mL</td><td>6~7회</td><td>600~850mL</td></tr>
+            <tr data-b="2-4"><td>2~4개월</td><td>140~180mL</td><td>5~6회</td><td>700~950mL</td></tr>
+            <tr data-b="4-6"><td>4~6개월</td><td>160~210mL</td><td>4~5회</td><td>800~1,000mL</td></tr>
+            <tr data-b="6-9"><td>6~9개월</td><td>180~220mL</td><td>3~4회</td><td>600~800mL + 이유식</td></tr>
+            <tr data-b="9-12"><td>9~12개월</td><td>180~240mL</td><td>2~3회</td><td>500~700mL + 이유식</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 체중별 빠른표 -->
+    <section class="card" aria-labelledby="h-weight-table">
+      <h2 id="h-weight-table">⚖️ 체중별 하루 분유량 빠른표</h2>
+      <p class="sub">이유식 시작 전(대략 6개월 미만) 기준입니다. 표의 강조된 줄은 지금 입력한 체중과 가깝습니다.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>몸무게</th><th>140mL/kg</th><th>150mL/kg</th><th>160mL/kg</th></tr></thead>
+          <tbody id="weightTableBody">
+            <tr><td>3kg</td><td>420mL</td><td>450mL</td><td>480mL</td></tr>
+            <tr><td>3.5kg</td><td>490mL</td><td>525mL</td><td>560mL</td></tr>
+            <tr><td>4kg</td><td>560mL</td><td>600mL</td><td>640mL</td></tr>
+            <tr><td>4.5kg</td><td>630mL</td><td>675mL</td><td>720mL</td></tr>
+            <tr><td>5kg</td><td>700mL</td><td>750mL</td><td>800mL</td></tr>
+            <tr><td>5.5kg</td><td>770mL</td><td>825mL</td><td>880mL</td></tr>
+            <tr><td>6kg</td><td>840mL</td><td>900mL</td><td>960mL</td></tr>
+            <tr><td>6.5kg</td><td>910mL</td><td>960mL</td><td>960mL</td></tr>
+            <tr><td>7kg</td><td>960mL</td><td>960mL</td><td>960mL</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">하루 960mL 이상은 과다섭취로 보아 상한을 두는 경우가 많습니다.</p>
+    </section>
+
+    <!-- 기저귀 체크 -->
+    <section class="card" aria-labelledby="h-diaper">
+      <h2 id="h-diaper">💧 소변 기저귀·탈수 체크리스트</h2>
+      <p class="sub">잘 먹고 있는지는 분유 양보다 소변과 체중으로 봅니다. 아래 항목 중 <b>해당하는 것에 체크</b>해 보세요.</p>
+      <ul class="check-list" id="checkList">
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>소변 기저귀가 하루 6회 미만이다 (생후 2주 이내는 5회 미만)</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>6시간 넘게 소변을 보지 않았다</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>입술·입안이 마르고 침이 적다</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>울어도 눈물이 나오지 않는다</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>정수리(천문)가 쑥 들어가 보인다</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>축 처지고 잘 깨지 않으며 잘 먹으려 하지 않는다</span></label></li>
+        <li><label class="check-item"><input type="checkbox" data-risk="1"><span>38도 이상 열이 난다</span></label></li>
+        <li><label class="check-item"><input type="checkbox"><span>소변 기저귀가 하루 6회 이상이고, 체중이 늘고 있다</span></label></li>
+      </ul>
+      <div class="verdict" id="verdict" role="status" aria-live="polite">
+        체크하면 결과가 여기에 표시됩니다.
+        <span class="vs">소변 6회 이상 · 피부 탄력 정상 · 깨어 있을 때 눈 맞춤 · 체중 증가는 잘 먹고 있다는 신호입니다.</span>
+      </div>
+    </section>
+
+    <!-- 티스토리 카드 -->
+    <section class="card" aria-labelledby="h-post">
+      <h2 id="h-post">📖 함께 읽으면 좋은 글</h2>
+      <p class="sub">분유량이 갑자기 줄었을 때, 병원에 가야 하는 신호와 집에서 해 볼 수 있는 방법을 정리했습니다.</p>
+      <a class="post-card" href="https://daily-care-info.tistory.com/6" target="_blank" rel="noopener">
+        <span class="thumb" aria-hidden="true">🍼</span>
+        <span class="txt">
+          <span class="kicker">생활플러스 정보노트 · 육아</span>
+          <span class="title">아기 분유량이 갑자기 줄었을 때 — 원더윅스·이앓이·병원 가야 할 때</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </section>
+
+    <!-- FAQ -->
+    <section class="card" aria-labelledby="h-faq">
+      <h2 id="h-faq">❓ 자주 묻는 질문</h2>
+      <p class="sub">검색에서 많이 들어오는 질문부터 정리했습니다.</p>
+
+      <details class="faq" open>
+        <summary>분유량은 몸무게로 어떻게 계산하나요?</summary>
+        <div class="answer">
+          <p>이유식 시작 전 아기의 하루 분유량은 흔히 <b>몸무게 1kg당 140~160mL(기준 150mL)</b>로 어림합니다. 예를 들어 4.5kg 아기라면 630~720mL, 기준치로는 675mL입니다.</p>
+          <p>하루 총량은 계속 커지지 않아 <b>960mL</b>를 넘기지 않도록 보는 경우가 많고, 6개월 이후 이유식이 열량을 나눠 맡으면 1kg당 80~105mL 수준으로 낮아집니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>4.5kg 2개월 아기는 하루 얼마나 먹어야 하나요?</summary>
+        <div class="answer">
+          <p>4.5kg × 150mL = <b>하루 약 675mL</b>가 기준치이고, 630~720mL를 참고 범위로 봅니다. 하루 6회 먹인다면 1회 약 110~120mL씩, 4시간 간격이 됩니다.</p>
+          <p>같은 체중이라도 잘 자고 체중이 늘고 소변이 하루 6회 이상이면 평균보다 적게 먹어도 괜찮습니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>하루 분유량이 1,000mL를 넘어도 되나요?</summary>
+        <div class="answer">
+          <p>어느 연령이라도 <b>하루 960mL 이상은 과다섭취</b>로 보아 비만 위험이 있다고 안내합니다(삼성서울병원 영양팀). 대한소아청소년과학회도 생후 4개월 이전에 1회 240mL 이상, 하루 1,000mL로도 만족하지 않으면 배고픔보다 빨고 싶은 욕구일 가능성이 높다고 설명합니다.</p>
+          <p>이럴 때는 더 먹이기보다 안아주기, 쪽쪽이, 물 한 모금으로 달래 보세요.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>이유식을 시작하면 분유량은 어떻게 줄이나요?</summary>
+        <div class="answer">
+          <p>6~12개월에는 이유식이 하루 열량의 일부를 맡으므로 분유량이 체중 비례로 계속 늘지 않습니다. 임신육아종합포털 아이사랑은 6~12개월 분유를 <b>1kg당 90~100mL</b>로 안내합니다.</p>
+          <p>이유식 1~2회면 하루 700~800mL, 3회로 늘면 500~700mL 정도가 참고 범위입니다. 이유식 양이 늘면 분유는 범위의 아래쪽으로 내려갑니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>밤중 수유는 언제 끊어도 되나요?</summary>
+        <div class="answer">
+          <p>대한소아청소년과학회는 <b>생후 2개월, 체중 5.5kg 이상</b>부터 야간 수유를 건너뛸 수 있다고 안내합니다. 다만 생후 1개월 이전 아기가 5시간 이상 자며 공복이면 깨워서 먹이는 것이 좋습니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>분유를 갑자기 덜 먹는데 괜찮을까요?</summary>
+        <div class="answer">
+          <p>하루하루 먹는 양은 원더윅스, 이앓이, 코막힘, 주변 자극에 산만해지는 시기 때문에 오르내립니다. 체중이 늘고 소변 기저귀가 하루 6회 이상이며 깨어 있을 때 눈을 맞춘다면 며칠 덜 먹는 것은 대개 지나가는 일입니다.</p>
+          <p>원인별 대처와 병원에 가야 하는 신호는 <a href="https://daily-care-info.tistory.com/6" target="_blank" rel="noopener">아기 분유량이 갑자기 줄었을 때</a> 글에 정리해 두었습니다.</p>
+        </div>
+      </details>
+      <details class="faq">
+        <summary>모유와 분유를 같이 먹으면 어떻게 계산하나요?</summary>
+        <div class="answer">
+          <p>이 계산기는 <b>분유만 먹이는 경우</b>를 기준으로 합니다. 모유는 먹은 양을 재기 어려워, 혼합 수유라면 분유량만 따로 계산해야 합니다. 혼합 수유는 아기마다 차이가 커서 소아청소년과 의료진의 안내를 따르세요.</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- 출처·면책 -->
+    <section class="card" aria-labelledby="h-source">
+      <h2 id="h-source">📚 계산 근거와 출처</h2>
+      <p class="sub">아래 자료의 일반 기준을 정리해 계산식에 반영했습니다. 기관마다 수치가 조금씩 다릅니다.</p>
+      <div class="sources">
+        <ul>
+          <li>대한소아청소년과학회 「[신생아] 젖병 수유의 기본 원칙」 — 생후 1개월 60~90mL·3~4시간, 1개월 이후 120mL에서 6개월까지 180~240mL 하루 4~5회, 1kg당 평균 160mL, 1회 240mL·하루 1,000mL 기준, 2개월 5.5kg 이상 야간 수유</li>
+          <li>보건복지부 임신육아종합포털 아이사랑 「월령별 성장 및 돌보기」 — 3개월까지 1kg당 150~180mL, 3~6개월 약 120mL, 6~12개월 90~100mL</li>
+          <li>삼성서울병원 영양팀 수유 지침 — 하루 960mL 이상 과다섭취 주의</li>
+          <li>한국건강증진개발원 월령별 수유 횟수·양 표 — 1~4개월 4~10회 100~200mL 등</li>
+          <li>서울아산병원 신생아과 FAQ — 일일 150~180mL/kg가 성장에 적절</li>
+        </ul>
+      </div>
+      <p class="disclaimer" style="margin-top:14px">본 계산기는 일반적인 참고용이며, 미숙아·저체중아·질환이 있는 아기는 소아청소년과 전문의 상담을 권장합니다. 실제 수유량은 분유 제품 표기와 아이의 성장 상태를 우선해 주세요.</p>
+    </section>
+  </main>
+</div>
+
+<footer class="site">
+  <nav aria-label="사이트 안내">
+    <button type="button" data-modal="about">소개</button>
+    <button type="button" data-modal="contact">문의</button>
+    <button type="button" data-modal="disclaimer">면책 안내</button>
+    <button type="button" data-modal="privacy">개인정보 안내</button>
+    <a href="https://daily-care-info.tistory.com" target="_blank" rel="noopener">블로그 홈</a>
+  </nav>
+  <p class="cr">베이비케어 계산기 · 생활플러스 정보노트<br>본 페이지의 계산 결과는 일반적인 참고값이며 의학적 진단을 대신하지 않습니다.<br>© 2026 생활플러스 정보노트. All rights reserved.</p>
+</footer>
+
+<dialog id="modal-about">
+  <div class="d-head"><h3>소개</h3><button class="d-close" type="button" aria-label="닫기">×</button></div>
+  <div class="d-body">
+    <p><b>베이비케어 계산기</b>는 생활플러스 정보노트가 만드는 육아·건강 계산 도구입니다. 신생아 분유량 계산기는 대한소아청소년과학회, 보건복지부 아이사랑, 국내 대학병원 수유 지침에 안내된 일반 기준을 정리해 만들었습니다.</p>
+    <p>수유량은 아기마다 차이가 커서 숫자 하나로 정답을 말할 수 없습니다. 이 계산기는 병원에 물어보기 전에 대략적인 기준선을 잡고, 우리 아기가 잘 먹고 있는지 스스로 점검하는 데 쓰는 도구입니다.</p>
+  </div>
+</dialog>
+
+<dialog id="modal-contact">
+  <div class="d-head"><h3>문의</h3><button class="d-close" type="button" aria-label="닫기">×</button></div>
+  <div class="d-body">
+    <p>계산 결과가 이상하거나, 다뤄 주었으면 하는 계산기가 있다면 블로그 글의 댓글로 알려 주세요. 확인 후 반영하겠습니다.</p>
+    <p>블로그: <a href="https://daily-care-info.tistory.com" target="_blank" rel="noopener">daily-care-info.tistory.com</a></p>
+    <p>아기의 건강 상태에 대한 개별 상담은 답변드리지 않으며, 소아청소년과 진료를 권장합니다.</p>
+  </div>
+</dialog>
+
+<dialog id="modal-disclaimer">
+  <div class="d-head"><h3>면책 안내</h3><button class="d-close" type="button" aria-label="닫기">×</button></div>
+  <div class="d-body">
+    <p>본 계산기와 페이지의 내용은 일반적인 정보 제공을 목적으로 하며, 의학적 진단·처방·치료를 대신하지 않습니다.</p>
+    <p>미숙아·저체중아·선천성 질환이 있거나 특수 분유를 먹는 아기는 계산 결과와 다른 양이 필요할 수 있으므로 소아청소년과 전문의 상담을 권장합니다.</p>
+    <p>계산 결과를 참고해 내린 판단과 그 결과에 대해 운영자는 책임지지 않습니다. 아기의 상태가 걱정되면 언제든 의료기관을 찾아 주세요.</p>
+  </div>
+</dialog>
+
+<dialog id="modal-privacy">
+  <div class="d-head"><h3>개인정보 안내</h3><button class="d-close" type="button" aria-label="닫기">×</button></div>
+  <div class="d-body">
+    <p>이 계산기는 <b>모든 계산을 사용자의 브라우저 안에서만</b> 처리합니다. 입력한 몸무게·월령·수유 횟수는 서버로 전송되지 않고, 어디에도 저장되지 않으며, 페이지를 닫으면 사라집니다.</p>
+    <p>회원가입이나 로그인이 없고 이름·연락처 같은 개인정보를 받지 않습니다.</p>
+    <p>페이지에는 블로그 운영을 위한 방문 통계 도구가 포함될 수 있으며, 이 경우에도 개인을 식별하지 않는 형태로 집계됩니다.</p>
+  </div>
+</dialog>
+
+<script>
+(function () {
+  "use strict";
+
+  var BUCKETS = {
+    "0-1":  { label: "0~1개월", mult: { low: 140, base: 150, high: 160 }, auto: 7, min: 6, max: 8, solid: false },
+    "1-2":  { label: "1~2개월", mult: { low: 140, base: 150, high: 160 }, auto: 6, min: 5, max: 8, solid: false },
+    "2-4":  { label: "2~4개월", mult: { low: 140, base: 150, high: 160 }, auto: 6, min: 5, max: 7, solid: false },
+    "4-6":  { label: "4~6개월", mult: { low: 140, base: 150, high: 160 }, auto: 5, min: 4, max: 6, solid: false },
+    "6-9":  {
+      label: "6~9개월", auto: 5, min: 3, max: 6, solid: true,
+      variants: {
+        none: { mult: { low: 140, base: 150, high: 160 }, auto: 5 },
+        s12:  { mult: { low: 85,  base: 95,  high: 105 }, auto: 4 },
+        s3:   { mult: { low: 75,  base: 85,  high: 95  }, auto: 3 }
+      }
+    },
+    "9-12": {
+      label: "9~12개월", auto: 4, min: 2, max: 5, solid: true,
+      variants: {
+        none: { mult: { low: 120, base: 130, high: 140 }, auto: 4 },
+        s12:  { mult: { low: 80,  base: 90,  high: 100 }, auto: 3 },
+        s3:   { mult: { low: 70,  base: 80,  high: 90  }, auto: 3 }
+      }
+    }
+  };
+
+  var WEEKS = {
+    w1: { label: "1주 이내", per: "30~60mL", perMid: 45, feeds: "8~10회", total: "250~450mL", tip: "첫 2~3일은 30~60mL로 시작해 조금씩 늘립니다. 3~4시간마다 수유하세요." },
+    w2: { label: "1~2주", per: "50~80mL", perMid: 65, feeds: "7~8회", total: "400~600mL", tip: "3~4시간마다 60~90mL가 기준입니다. 5시간 넘게 자면 깨워서 먹이세요." },
+    w3: { label: "2~4주", per: "60~100mL", perMid: 80, feeds: "6~7회", total: "450~700mL", tip: "한 번에 먹는 양이 빠르게 늘어나는 시기입니다. 배고픔 신호에 맞춰 주세요." }
+  };
+
+  var CAP_WARN = 960;   // 과다섭취 기준 (최대 1,000mL는 안내 문구로만 표시)
+
+  var $ = function (id) { return document.getElementById(id); };
+  var monthInputs = document.querySelectorAll('input[name="month"]');
+  var weekInputs = document.querySelectorAll('input[name="week"]');
+  var solidInputs = document.querySelectorAll('input[name="solid"]');
+
+  var weightNum = $("weightNum");
+  var weightRange = $("weightRange");
+  var feedsSel = $("feeds");
+  var notesEl = $("notes");
+
+  function checkedValue(list, fallback) {
+    for (var i = 0; i < list.length; i++) { if (list[i].checked) return list[i].value; }
+    return fallback;
+  }
+
+  function roundMl(n) {
+    if (!isFinite(n)) return 0;
+    return Math.max(5, Math.round(n / 5) * 5);
+  }
+
+  function fmt(n) {
+    return n.toLocaleString("ko-KR");
+  }
+
+  function fmtInterval(hours) {
+    if (!isFinite(hours) || hours <= 0) return "-";
+    var totalMin = Math.round(hours * 60);
+    var h = Math.floor(totalMin / 60);
+    var m = totalMin % 60;
+    // 5분 단위로 반올림
+    m = Math.round(m / 5) * 5;
+    if (m === 60) { h += 1; m = 0; }
+    if (m === 0) return h + "시간";
+    return h + "시간 " + m + "분";
+  }
+
+  function currentState() {
+    var bucketKey = checkedValue(monthInputs, "1-2");
+    var bucket = BUCKETS[bucketKey];
+    var weekKey = checkedValue(weekInputs, "w2");
+
+    var solidMode = bucket.solid ? checkedValue(solidInputs, "s12") : "none";
+
+    var mult = bucket.mult;
+    var autoFeeds = bucket.auto;
+    if (bucket.solid) {
+      mult = bucket.variants[solidMode].mult;
+      autoFeeds = bucket.variants[solidMode].auto;
+    }
+    if (bucketKey === "0-1") {
+      // 신생아는 주수에 따라 수유 횟수가 달라집니다
+      autoFeeds = weekKey === "w1" ? 8 : (weekKey === "w2" ? 7 : 6);
+    }
+
+    var w = parseFloat(weightNum.value);
+    if (!isFinite(w)) w = 0;
+    w = Math.min(15, Math.max(2, w));
+
+    var feedChoice = feedsSel.value;
+    var count = feedChoice === "auto" ? autoFeeds : parseInt(feedChoice, 10);
+    if (!isFinite(count) || count < 2) count = autoFeeds;
+    var countIsAuto = feedChoice === "auto";
+
+    var rawLow = w * mult.low;
+    var rawBase = w * mult.base;
+    var rawHigh = w * mult.high;
+
+    var capApplied = rawBase > CAP_WARN;
+
+    var low = roundMl(Math.min(rawLow, CAP_WARN));
+    var base = roundMl(Math.min(rawBase, CAP_WARN));
+    var high = roundMl(Math.min(rawHigh, CAP_WARN));
+
+    if (low > base) low = base;
+    if (high < base) high = base;
+
+    var perBaseRaw = base / count;
+    var perLow = roundMl(low / count);
+    var perHigh = roundMl(high / count);
+    var perBase = roundMl(perBaseRaw);
+    if (perLow > perBase) perLow = perBase;
+    if (perHigh < perBase) perHigh = perBase;
+
+    return {
+      bucketKey: bucketKey,
+      bucket: bucket,
+      weekKey: weekKey,
+      solidMode: solidMode,
+      mult: mult,
+      weight: w,
+      count: count,
+      countIsAuto: countIsAuto,
+      autoFeeds: autoFeeds,
+      rawLow: rawLow,
+      rawBase: rawBase,
+      rawHigh: rawHigh,
+      capApplied: capApplied,
+      low: low,
+      base: base,
+      high: high,
+      perBase: perBase,
+      perLow: perLow,
+      perHigh: perHigh,
+      interval: 24 / count
+    };
+  }
+
+  function buildNotes(s) {
+    var notes = [];
+
+    if (s.capApplied) {
+      notes.push({
+        warn: true,
+        text: "체중 기준으로 계산하면 하루 " + fmt(roundMl(s.rawBase)) + "mL지만, 하루 960mL 이상은 과다섭취로 볼 수 있어 상한(960mL)으로 표시했습니다. 더 먹으려 하면 안아주기·쪽쪽이로 달래 보세요."
+      });
+    }
+
+    if (s.perBase > 240) {
+      notes.push({
+        warn: true,
+        text: "1회량이 240mL를 넘습니다. 생후 4개월 이전이라면 배고픔보다 빨고 싶은 욕구일 수 있어요. 수유량을 더 늘리기 전에 의료진과 상담해 보세요."
+      });
+    }
+
+    if (s.bucketKey === "0-1") {
+      notes.push({
+        text: "생후 1개월 미만은 하루하루 먹는 양이 크게 달라집니다. 위의 주수별 참고량을 우선 보고, 5시간 넘게 자며 공복이면 깨워서 먹이세요."
+      });
+    }
+
+    if (s.bucketKey === "1-2" || s.bucketKey === "0-1") {
+      notes.push({
+        text: "생후 2개월·체중 5.5kg 이상이면 야간 수유를 건너뛸 수 있습니다. 아직 그 전이라면 밤에도 4시간 안팎으로 먹이는 것이 좋습니다."
+      });
+    }
+
+    if (s.count < s.bucket.min) {
+      notes.push({
+        text: "이 월령의 일반적인 수유 횟수(" + s.bucket.min + "~" + s.bucket.max + "회)보다 적습니다. 1회량이 많아지니 아기가 토하지 않는지 살펴보세요."
+      });
+    }
+
+    if (s.bucket.solid && s.solidMode !== "none") {
+      notes.push({
+        text: "이유식이 하루 열량의 일부를 맡고 있어 체중 비례보다 낮은 기준(1kg당 " + s.mult.base + "mL)을 적용했습니다. 이유식 양이 늘면 분유는 범위의 아래쪽으로 내려갑니다."
+      });
+    }
+
+    if (s.bucket.solid) {
+      notes.push({
+        text: "밤에 길게 자는 아기라면 위 수유텀은 하루를 고르게 나눈 평균입니다. 실제로는 낮 수유텀이 이보다 짧고, 첫 수유와 마지막 수유 간격이 깁니다."
+      });
+    }
+
+    if (s.bucket.solid && s.solidMode === "none") {
+      notes.push({
+        warn: true,
+        text: "6개월이 지났다면 이유식 시작 시기입니다. 이유식을 시작하면 분유량은 '이유식 병행'으로 바꿔 다시 계산해 보세요."
+      });
+    }
+
+    notes.push({
+      text: "이 숫자는 목표가 아니라 참고값입니다. 잘 자고, 소변이 하루 6회 이상이고, 체중이 성장 곡선을 따라 늘고 있다면 평균보다 적게 먹어도 괜찮습니다."
+    });
+
+    return notes;
+  }
+
+  function renderWeeks(s) {
+    var block = $("weeksBlock");
+    var card = $("weekTableCard");
+    var note = $("weekNote");
+
+    if (s.bucketKey !== "0-1") {
+      block.hidden = true;
+      card.hidden = true;
+      note.hidden = true;
+      return;
+    }
+
+    block.hidden = false;
+    card.hidden = false;
+    note.hidden = false;
+
+    var w = WEEKS[s.weekKey];
+    note.innerHTML =
+      '<h3>🍼 ' + w.label + ' 참고량</h3>' +
+      '<div class="wline"><span>1회 수유량</span><b>' + w.per + '</b></div>' +
+      '<div class="wline"><span>하루 수유 횟수</span><b>' + w.feeds + '</b></div>' +
+      '<div class="wline"><span>하루 총량(참고)</span><b>' + w.total + '</b></div>' +
+      '<p style="margin-top:8px">' + w.tip + '</p>';
+  }
+
+  function highlightRows(s) {
+    var rows = document.querySelectorAll("#monthTableBody tr");
+    for (var i = 0; i < rows.length; i++) {
+      rows[i].classList.toggle("hl", rows[i].getAttribute("data-b") === s.bucketKey);
+    }
+    var wRows = document.querySelectorAll("#weightTableBody tr");
+    var nearest = null, nearestDiff = Infinity;
+    for (var j = 0; j < wRows.length; j++) {
+      var first = wRows[j].querySelector("td");
+      var kg = parseFloat(first.textContent);
+      var diff = Math.abs(kg - s.weight);
+      if (diff < nearestDiff) { nearestDiff = diff; nearest = wRows[j]; }
+    }
+    for (var k = 0; k < wRows.length; k++) { wRows[k].classList.remove("hl"); }
+    if (nearest && nearestDiff <= 0.5) nearest.classList.add("hl");
+  }
+
+  function render() {
+    var s = currentState();
+
+    $("totalBase").textContent = fmt(s.base);
+    $("totalRange").textContent = s.capApplied
+      ? "상한 960mL 적용 · 최대 1,000mL까지"
+      : "참고 범위 " + fmt(s.low) + " ~ " + fmt(s.high) + "mL";
+
+    var badges = [];
+    badges.push(s.mult.base + "mL/kg 기준");
+    if (s.bucketKey === "0-1") badges.push("주수 참고 우선");
+    if (s.capApplied) badges.push("960mL 상한 적용");
+    badges.push(s.count + "회 기준");
+    $("mainBadges").innerHTML = badges.map(function (b) {
+      return '<span class="badge">' + b + "</span>";
+    }).join("");
+
+    $("formula").textContent = s.weight.toFixed(1) + "kg × " + s.mult.base + "mL/kg = " + fmt(s.base) + "mL";
+
+    $("perFeed").textContent = fmt(s.perBase);
+    $("perFeedRange").textContent = fmt(s.perLow) === fmt(s.perHigh)
+      ? fmt(s.perBase) + "mL"
+      : fmt(s.perLow) + " ~ " + fmt(s.perHigh) + "mL";
+
+    if (s.bucketKey === "0-1") {
+      // 생후 1개월 미만은 체중 계산보다 주수별 참고량이 우선입니다
+      var wk = WEEKS[s.weekKey];
+      $("mainCap").textContent = "체중 기준 하루 분유량 (참고)";
+      $("perFeedCap").textContent = "주수별 1회 참고량";
+      $("perFeed").textContent = fmt(wk.perMid);
+      $("perFeedRange").textContent = wk.per + " · 하루 " + wk.feeds;
+    } else {
+      $("mainCap").textContent = "하루 권장 총 분유량";
+      $("perFeedCap").textContent = "1회 적정 수유량";
+    }
+    $("interval").textContent = fmtInterval(s.interval);
+    $("intervalFoot").textContent = "하루 " + s.count + "회 평균 간격";
+    $("feedHint").textContent = s.countIsAuto
+      ? (s.bucketKey === "0-1"
+        ? "이 시기 권장 횟수는 " + WEEKS[s.weekKey].feeds + "입니다. 실제로 먹이는 횟수가 다르면 직접 골라 주세요 — 하루 총량은 그대로 두고 1회량만 다시 나눕니다."
+        : "이 월령 권장 횟수는 " + s.bucket.min + "~" + s.bucket.max + "회입니다. 실제로 먹이는 횟수가 다르면 직접 골라 주세요 — 하루 총량은 그대로 두고 1회량만 다시 나눕니다.")
+      : "하루 " + s.count + "회로 나눠 1회량을 계산했습니다. 하루 총량은 그대로입니다.";
+
+    // 노트
+    var notes = buildNotes(s);
+    notesEl.innerHTML = notes.map(function (n) {
+      return '<li class="' + (n.warn ? "warn" : "") + '">' + n.text + "</li>";
+    }).join("");
+
+    // 주수 안내
+    renderWeeks(s);
+
+    // 이유식 필드 표시
+    var solidField = $("solidField");
+    solidField.hidden = !s.bucket.solid;
+
+    highlightRows(s);
+  }
+
+  function clampWeight(v) {
+    v = parseFloat(v);
+    if (!isFinite(v)) return 4.5;
+    return Math.min(15, Math.max(2, Math.round(v * 10) / 10));
+  }
+
+  weightNum.addEventListener("input", function () {
+    var raw = weightNum.value;
+    if (raw === "" || raw === "." ) return;
+    var v = clampWeight(raw);
+    weightRange.value = v;
+    paintRange(v);
+    render();
+  });
+
+  weightNum.addEventListener("blur", function () {
+    var v = clampWeight(weightNum.value);
+    weightNum.value = v.toFixed(1);
+    weightRange.value = v;
+    paintRange(v);
+    render();
+  });
+
+  weightRange.addEventListener("input", function () {
+    var v = parseFloat(weightRange.value);
+    weightNum.value = v.toFixed(1);
+    paintRange(v);
+    render();
+  });
+
+  function paintRange(v) {
+    var pct = ((v - 2) / (15 - 2)) * 100;
+    weightRange.style.setProperty("--fill", pct + "%");
+  }
+
+  monthInputs.forEach(function (el) {
+    el.addEventListener("change", function () {
+      // 월령 기본 체중 제안 (사용자가 이미 만졌으면 건드리지 않음)
+      render();
+    });
+  });
+  weekInputs.forEach(function (el) { el.addEventListener("change", render); });
+  solidInputs.forEach(function (el) { el.addEventListener("change", render); });
+  feedsSel.addEventListener("change", render);
+
+  // 체크리스트
+  var checkList = $("checkList");
+  var verdict = $("verdict");
+  checkList.addEventListener("change", function () {
+    var boxes = checkList.querySelectorAll("input[type=checkbox]");
+    var risks = 0;
+    var good = 0;
+    for (var i = 0; i < boxes.length; i++) {
+      if (!boxes[i].checked) continue;
+      if (boxes[i].getAttribute("data-risk") === "1") risks++;
+      else good++;
+    }
+
+    if (risks === 0) {
+      verdict.className = "verdict";
+      verdict.innerHTML = (good > 0
+        ? "지금 체크한 항목은 <b>잘 먹고 있다는 신호</b>예요. 탈수 위험 신호는 체크되지 않았습니다."
+        : "탈수 위험 신호가 체크되지 않았습니다. 소변 6회 이상 · 체중 증가를 계속 확인해 주세요.")
+        + '<span class="vs">위 항목 중 하나라도 새로 나타나면 다시 체크해 보세요.</span>';
+    } else if (risks <= 2) {
+      verdict.className = "verdict warn";
+      verdict.innerHTML = "위험 신호 " + risks + "개가 체크되었습니다. <b>소아청소년과 상담을 권장</b>합니다."
+        + '<span class="vs">수유량을 억지로 늘리기보다, 소변 횟수와 체중을 기록해 진료 때 보여 주세요.</span>';
+    } else {
+      verdict.className = "verdict warn";
+      verdict.innerHTML = "위험 신호 " + risks + "개가 체크되었습니다. <b>당일 소아청소년과 진료</b>를 받으세요."
+        + '<span class="vs">축 처짐·눈물 없음·천문 함몰·38도 이상 열은 탈수나 감염 신호일 수 있습니다.</span>';
+    }
+  });
+
+  // 결과 복사
+  $("copyBtn").addEventListener("click", function () {
+    var s = currentState();
+    var w = WEEKS[s.weekKey];
+    var lines = [
+      "[베이비케어 계산기] 분유량 계산 결과",
+      "· 월령: " + s.bucket.label + (s.bucketKey === "0-1" ? " (" + w.label + ")" : ""),
+      "· 몸무게: " + s.weight.toFixed(1) + "kg",
+      "· 하루 권장 총 분유량: " + fmt(s.base) + "mL (참고 " + fmt(s.low) + "~" + fmt(s.high) + "mL, " + s.mult.base + "mL/kg 기준)",
+      "· 1회 적정 수유량: " + fmt(s.perBase) + "mL (" + fmt(s.perLow) + "~" + fmt(s.perHigh) + "mL)",
+      "· 권장 수유텀: " + fmtInterval(s.interval) + " (하루 " + s.count + "회)"
+    ];
+    var text = lines.join("\n");
+    var btn = this;
+    var done = function () {
+      btn.textContent = "복사되었습니다 ✓";
+      setTimeout(function () { btn.textContent = "결과 복사하기"; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
+    } else {
+      fallbackCopy(text, done);
+    }
+  });
+
+  function fallbackCopy(text, cb) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); cb(); } catch (e) { }
+    document.body.removeChild(ta);
+  }
+
+  // 초기화
+  $("resetBtn").addEventListener("click", function () {
+    document.querySelector('input[name="month"][value="1-2"]').checked = true;
+    document.querySelector('input[name="week"][value="w2"]').checked = true;
+    document.querySelector('input[name="solid"][value="s12"]').checked = true;
+    feedsSel.value = "auto";
+    weightNum.value = "4.5";
+    weightRange.value = 4.5;
+    paintRange(4.5);
+    var boxes = checkList.querySelectorAll("input[type=checkbox]");
+    for (var i = 0; i < boxes.length; i++) boxes[i].checked = false;
+    verdict.className = "verdict";
+    verdict.innerHTML = '체크하면 결과가 여기에 표시됩니다.<span class="vs">소변 6회 이상 · 피부 탄력 정상 · 깨어 있을 때 눈 맞춤 · 체중 증가는 잘 먹고 있다는 신호입니다.</span>';
+    render();
+  });
+
+  // 모달
+  document.querySelectorAll("[data-modal]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var d = document.getElementById("modal-" + btn.getAttribute("data-modal"));
+      if (d && d.showModal) d.showModal();
+    });
+  });
+  document.querySelectorAll("dialog").forEach(function (d) {
+    d.addEventListener("click", function (e) {
+      if (e.target === d) d.close();
+    });
+    var closeBtn = d.querySelector(".d-close");
+    if (closeBtn) closeBtn.addEventListener("click", function () { d.close(); });
+  });
+
+  // 첫 렌더
+  paintRange(parseFloat(weightRange.value));
+  render();
+})();
+</script>
+</body>
+</html>
